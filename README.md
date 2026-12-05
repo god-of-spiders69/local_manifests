@@ -2,9 +2,9 @@ Achu is still gay
 
 # Local_Manifests_Violet
 
-Local Manifests for Lunaris ROM (Android 16)
+Local Manifests for new ROMS (Android 17)
 
 ```
-git clone https://github.com/sexa-spidy/local_manifests.git -b lunaris .repo/local_manifests
+git clone https://github.com/sexa-spidy/local_manifests.git -b 17 .repo/local_manifests
 
 ```
