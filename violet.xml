@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="sx-github" fetch="https://github.com" />
+  <remote name="sx-gitlab" fetch="https://gitlab.com" />
+
+  <!-- Device trees -->
+  <project path="device/xiaomi/violet" name="sexa-spidy/android_device_xiaomi_violet" remote="sx-github" revision="seventeen" />
+  <project path="device/xiaomi/sm6150-common" name="sexa-spidy/android_device_xiaomi_sm6150-common" remote="sx-github" revision="seventeen" />
+
+  <!-- Kernel -->
+  <project path="kernel/xiaomi/sm6150" name="PixelOS-Devices/android_kernel_xiaomi_sm6150" remote="sx-github" revision="seventeen" />
+
+  <!-- Vendor blobs -->
+  <project path="vendor/xiaomi/violet" name="NoPrincessHere/proprietary_vendor_xiaomi_violet" remote="sx-gitlab" revision="seventeen" />
+  <project path="vendor/xiaomi/sm6150-common" name="NoPrincessHere/proprietary_vendor_xiaomi_sm6150-common" remote="sx-gitlab" revision="seventeen" />
+
+  <!-- MIUI Camera (Git LFS) -->
+  <project path="vendor/miuicamera-violet" name="xiaomi-sm6150/proprietary_vendor_miuicamera-violet" remote="sx-github" revision="seventeen" />
+
+  <!-- Hardware -->
+  <project path="hardware/xiaomi" name="PixelOS-AOSP/android_hardware_xiaomi" remote="sx-github" revision="seventeen" />
+
+  <!-- Dolby -->
+  <project path="vendor/oneplus/dolby" name="sexa-spidy/vendor_oneplus_dolby" remote="sx-github" revision="main" />
+</manifest>
